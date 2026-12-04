@@ -1,0 +1,292 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf6ee;
+  --color-cream: #f3e9d7;
+  --color-sand: #e7d9c2;
+  --color-ink: #1a1611;
+  --color-ink-soft: #4a4238;
+  --color-muted: #7a6e5d;
+  --color-gold: #a56e1e;
+  --color-gold-light: #c79a4b;
+  --color-forest: #1f3b32;
+  --color-forest-light: #2c5347;
+  --color-clay: #8c4a32;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #eddbb6;
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 0.65rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 0.72rem 1.1rem;
+    transition:
+      background-color 150ms ease,
+      color 150ms ease,
+      border-color 150ms ease,
+      transform 150ms ease;
+    white-space: nowrap;
+  }
+
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background-color: var(--color-forest);
+    color: #fdf9f0;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--color-forest-light);
+  }
+
+  .btn-gold {
+    background-color: var(--color-gold);
+    color: #fffaf0;
+  }
+
+  .btn-gold:hover {
+    background-color: #8f5f18;
+  }
+
+  .btn-outline {
+    border: 1px solid var(--color-sand);
+    color: var(--color-ink);
+    background-color: transparent;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--color-gold-light);
+    background-color: #fbf2e1;
+  }
+
+  .btn-ghost {
+    color: var(--color-ink-soft);
+    background-color: transparent;
+  }
+
+  .btn-ghost:hover {
+    background-color: var(--color-cream);
+  }
+
+  .card {
+    background-color: #fffdf8;
+    border: 1px solid var(--color-sand);
+    border-radius: 1rem;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-sand);
+    background-color: #fbf4e6;
+    padding: 0.28rem 0.65rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--color-ink-soft);
+  }
+
+  .badge-gold {
+    border-color: #e3c893;
+    background-color: #f8e9c9;
+    color: #7c5214;
+  }
+
+  .badge-forest {
+    border-color: #c2d6ce;
+    background-color: #e6f0eb;
+    color: #21493c;
+  }
+
+  .input {
+    width: 100%;
+    border-radius: 0.65rem;
+    border: 1px solid var(--color-sand);
+    background-color: #fffdf8;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.95rem;
+    color: var(--color-ink);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .input::placeholder {
+    color: #a99c86;
+  }
+
+  .input:focus {
+    outline: none;
+    border-color: var(--color-gold-light);
+    box-shadow: 0 0 0 3px rgba(199, 154, 75, 0.18);
+  }
+
+  .label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  .prose-note {
+    font-size: 0.925rem;
+    line-height: 1.65;
+    color: var(--color-ink-soft);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Cifra                                                                     */
+/* -------------------------------------------------------------------------- */
+
+.chord-sheet {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+.chord-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  row-gap: 0.3rem;
+}
+
+.chord-token {
+  display: inline-flex;
+  flex-direction: column;
+  max-width: 100%;
+}
+
+.chord-name {
+  font-family: ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-gold);
+  letter-spacing: 0.01em;
+  white-space: pre;
+  user-select: all;
+}
+
+.chord-text {
+  font-size: 1em;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  color: var(--color-ink);
+}
+
+.sheet-section {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.15rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-clay);
+}
+
+.sheet-section::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-sand);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Impressão                                                                 */
+/* -------------------------------------------------------------------------- */
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .print-plain {
+    border: none !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .chord-name {
+    color: #000;
+  }
+
+  .print-page-break {
+    break-before: page;
+  }
+
+  a {
+    text-decoration: none;
+    color: #000;
+  }
+}
+
+@page {
+  margin: 14mm;
+}
