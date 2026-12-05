@@ -370,7 +370,7 @@ export function buildLocalMedley(message: string, history: string[], songs: Song
       sections[sections.length - 1].key
     }. ${
       brazilPool
-        ? "Seleção restrita à coleção Brasil (Frida Vingren e João Gomes da Rocha). "
+        ? "Seleção restrita à coleção Brasil (hinódia brasileira em domínio público). "
         : brazil
           ? "Não há hinos brasileiros suficientes no catálogo; a seleção usa o repertório geral. "
           : ""
