@@ -20,7 +20,7 @@ export default function HomePage() {
   const songs = getAllSongs();
   const aiEnabled = isAIEnabled();
   const featured = [
-    "noite-de-paz",
+    "deus-vai-te-guiar",
     "coroai",
     "sou-feliz-com-jesus",
     "o-pao-da-vida",
@@ -98,6 +98,9 @@ export default function HomePage() {
               </Link>
               <Link href="/musicas?tag=salmo" className="rounded-full border border-paper/20 px-2.5 py-1 transition-colors hover:border-gold-light hover:text-gold-light">
                 salmos
+              </Link>
+              <Link href="/musicas?tag=brasil" className="rounded-full border border-paper/20 px-2.5 py-1 transition-colors hover:border-gold-light hover:text-gold-light">
+                Brasil
               </Link>
             </div>
           </div>

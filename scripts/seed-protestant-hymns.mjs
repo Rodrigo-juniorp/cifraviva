@@ -1226,6 +1226,502 @@ Than [D]when we'd [D7]first be[G]gun.`,
 [F]The body they may [C]kill; God's [G]truth abideth [C]still;
 [F]His kingdom [C]is for[G]ev[C]er.`,
   },
+  {
+    slug: "deus-vai-te-guiar",
+    title: "Deus Vai Te Guiar",
+    artist: "Frida Vingren · Harpa Cristã 28",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "confiança", "consolação", "fé", "domínio público"],
+    key: "G",
+    bpm: 84,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 28. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino de consolo e confiança, muito cantado nas Assembleias de Deus. Bom para cultos de oração e momentos de provação.",
+    chordpro: `{comment: Estrofe 1}
+[G]Andas carregado de tris[C]teza e dor,
+[G]Sem nenhum auxílio, nem um Sal[D]vador?
+[G]Ouve a mensagem de teu bom Je[C]sus,
+[G]E tem mais coragem, [D]leva a tua [G]cruz.
+
+{comment: Coro}
+[G]Deus vai te guiar com Sua forte [C]mão;
+[G]Podes descansar na tribu[D]lação;
+[G]Seja tua vida livre de pe[C]sar;
+[G]Em tristeza e lida [D]Deus vai te gui[G]ar.
+
+{comment: Estrofe 2}
+[G]Toda carga por ti, Ele quer le[C]var;
+[G]Alma dolorida, ouve o Seu fa[D]lar;
+[G]Senda espinhosa Ele já an[C]dou,
+[G]Morte afrontosa [D]por ti supor[G]tou.
+
+{comment: Coro}
+[G]Deus vai te guiar com Sua forte [C]mão;
+[G]Podes descansar na tribu[D]lação;
+[G]Seja tua vida livre de pe[C]sar;
+[G]Em tristeza e lida [D]Deus vai te gui[G]ar.
+
+{comment: Estrofe 3}
+[G]Se estás tentado, Deus te ajuda[C]rá,
+[G]Sempre confiando, te liberta[D]rá;
+[G]As pisadas segue do teu Salva[C]dor,
+[G]Crendo em Deus, prossegue, [D]seja como [G]for.
+
+{comment: Coro}
+[G]Deus vai te guiar com Sua forte [C]mão;
+[G]Podes descansar na tribu[D]lação;
+[G]Seja tua vida livre de pe[C]sar;
+[G]Em tristeza e lida [D]Deus vai te gui[G]ar.`,
+  },
+  {
+    slug: "se-cristo-comigo-vai",
+    title: "Se Cristo Comigo Vai",
+    artist: "Frida Vingren · Harpa Cristã 515",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "confiança", "missões", "fé", "domínio público"],
+    key: "G",
+    bpm: 92,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 515. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino de disposição para seguir Cristo. Bom para consagração, envio missionário e encerramento de culto.",
+    chordpro: `{comment: Estrofe 1}
+[G]Se, pelos vales, eu peregrino vou an[C]dar
+Ou na luz gloriosa de Cristo habi[G]tar,
+Irei com meu Senhor pra onde Ele [D]for.
+Confiando na graça de meu Salva[G]dor.
+
+{comment: Coro}
+[G]Se Cristo comigo vai, eu ire[C]i
+E não temerei, com gozo irei; comigo [G]vai;
+E grato servir a Jesus, levar a [D]cruz;
+Se Cristo comigo vai, eu ire[G]i.
+
+{comment: Estrofe 2}
+[G]Se lá para o deserto Jesus me quer man[C]dar;
+Levando boas novas de salvação sem [G]par;
+Eu lidarei, então, com paz no cora[D]ção.
+A Cristo seguindo, sem mais dila[G]ção.
+
+{comment: Coro}
+[G]Se Cristo comigo vai, eu ire[C]i
+E não temerei, com gozo irei; comigo [G]vai;
+E grato servir a Jesus, levar a [D]cruz;
+Se Cristo comigo vai, eu ire[G]i.
+
+{comment: Estrofe 3}
+[G]Será a minha sorte a dura cruz le[C]var,
+Sua graça e Seu poder, quero sempre aqui con[G]tar.
+Contente com Jesus, levando a minha [D]cruz.
+Eu falo de Cristo que é minha [G]luz.
+
+{comment: Coro}
+[G]Se Cristo comigo vai, eu ire[C]i
+E não temerei, com gozo irei; comigo [G]vai;
+E grato servir a Jesus, levar a [D]cruz;
+Se Cristo comigo vai, eu ire[G]i.
+
+{comment: Estrofe 4}
+[G]Ao Salvador Jesus eu desejo obede[C]cer,
+Pois na Sua Palavra encontro o meu sa[G]ber;
+Fiel a Deus serei, o mundo ven[D]cerei,
+Jesus vai comigo, não mais teme[G]rei.
+
+{comment: Coro}
+[G]Se Cristo comigo vai, eu ire[C]i
+E não temerei, com gozo irei; comigo [G]vai;
+E grato servir a Jesus, levar a [D]cruz;
+Se Cristo comigo vai, eu ire[G]i.`,
+  },
+  {
+    slug: "maravilhoso-e-jesus",
+    title: "Maravilhoso é Jesus",
+    artist: "Frida Vingren · Harpa Cristã 121",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "alegria", "salvação", "louvor", "domínio público"],
+    key: "C",
+    bpm: 108,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 121. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino alegre de testemunho e louvor a Cristo. Bom para abertura de culto e escola bíblica.",
+    chordpro: `{comment: Estrofe 1}
+[C]Maravilhoso é Je[F]sus,
+[C]Da minha vida a [G]luz,
+[C]Pois me salvando, me perdo[F]ando,
+[C]Para Sião me condu[G]z.
+
+{comment: Coro}
+[C]Maravilhoso, sim, maravi[F]lhoso!
+[C]É Cristo, pois salvou-me a [G]mim!
+[C]Maravilhoso e mui glor[F]ioso,
+[C]É Cristo, que [G]vive em [C]mim.
+
+{comment: Estrofe 2}
+[C]Nunca podia sa[F]ber,
+[C]Qual é o grande pra[G]zer,
+[C]Dum que perdido, arrepen[F]dido,
+[C]A graça vem rece[G]ber.
+
+{comment: Coro}
+[C]Maravilhoso, sim, maravi[F]lhoso!
+[C]É Cristo, pois salvou-me a [G]mim!
+[C]Maravilhoso e mui glor[F]ioso,
+[C]É Cristo, que [G]vive em [C]mim.
+
+{comment: Estrofe 3}
+[C]Ele nas trevas me a[F]chou,
+[C]Eternamente me a[G]mou;
+[C]Vida abundante, gozo bas[F]tante,
+[C]Tenho por quem me salv[G]ou.
+
+{comment: Coro}
+[C]Maravilhoso, sim, maravi[F]lhoso!
+[C]É Cristo, pois salvou-me a [G]mim!
+[C]Maravilhoso e mui glor[F]ioso,
+[C]É Cristo, que [G]vive em [C]mim.
+
+{comment: Estrofe 4}
+[C]Cristo é tudo pra [F]mim,
+[C]Também será para [G]ti;
+[C]Vou caminhando, sempre O lou[F]vando,
+[C]Pois Ele salvou-me a [G]mim!
+
+{comment: Coro}
+[C]Maravilhoso, sim, maravi[F]lhoso!
+[C]É Cristo, pois salvou-me a [G]mim!
+[C]Maravilhoso e mui glor[F]ioso,
+[C]É Cristo, que [G]vive em [C]mim.`,
+  },
+  {
+    slug: "seguir-a-cristo",
+    title: "Seguir a Cristo",
+    artist: "Frida Vingren · Harpa Cristã 320",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "discipulado", "decisão", "fé", "domínio público"],
+    key: "D",
+    bpm: 96,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 320. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino de apelo e discipulado, em sete estrofes. Bom para cultos de decisão e novos convertidos.",
+    chordpro: `{comment: Estrofe 1}
+[D]Queres tu seguir a Cristo,
+[G]E andar na Sua [D]luz?
+[G]Pelo mundo sempre [D]visto,
+[A]Por levar a sua [D]cruz?
+
+{comment: Estrofe 2}
+[D]Queres hoje dar o passo,
+[G]Para seres um cris[D]tão?
+[G]Vem, quebranta triste [D]laço
+[A]Do pecado e sedu[D]ção.
+
+{comment: Estrofe 3}
+[D]A cidade na montanha,
+[G]Não se pode escon[D]der,
+[G]E também, até ta[D]manha
+[A]Que à vida deu po[D]der.
+
+{comment: Estrofe 4}
+[D]Amas tu a Jesus Cristo,
+[G]Que por ti Sua vida [D]deu?
+[G]Vem, então, declara [D]isto:
+[A]Júbilo terás no [D]céu.
+
+{comment: Estrofe 5}
+[D]Ó vê bem o teu intento,
+[G]Custa tua vida, [D]sim!
+[G]Não resistas! Com a[D]lento,
+[A]Vem a Cristo, a luz sem [D]fim.
+
+{comment: Estrofe 6}
+[D]Vem, confessa teus pecados
+[G]Junto à cruz do Salva[D]dor;
+[G]Pede graça de segui[D]Lo,
+[A]Com coragem e a[D]mor.
+
+{comment: Estrofe 7}
+[D]Considera o grande gozo
+[G]Que no céu espera, [D]sim;
+[G]Aqui lutas, lá re[D]pouso,
+[A]Galardão terás en[D]fim.`,
+  },
+  {
+    slug: "eu-creio-sim",
+    title: "Eu Creio, Sim",
+    artist: "Frida Vingren · Harpa Cristã 59",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "fé", "salvação", "testemunho", "domínio público"],
+    key: "G",
+    bpm: 100,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 59. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino de testemunho pessoal de fé. Bom para cultos de testemunho e apelo evangelístico.",
+    chordpro: `{comment: Estrofe 1}
+[G]Te conhecer o amor sem [C]fim,
+[G]Um pecador fui [D]eu;
+[G]Em o meu pensar não houve lu[C]gar
+[G]Para Cristo e o [D]céu.
+
+{comment: Coro}
+[G]Eu creio, sim, [C]Já creio, sim,
+[G]Jesus morreu por [D]mim;
+[G]Pelo sangue Seu, que Ele verte[C]u,
+[G]Libertado fui por [D]fim.
+
+{comment: Estrofe 2}
+[G]Pois, quando vi Jesus por [C]mim,
+[G]Sofrendo sobre a [D]cruz,
+[G]O meu coração, sem hesita[C]ção,
+[G]Recebeu o amor e a [D]luz.
+
+{comment: Coro}
+[G]Eu creio, sim, [C]Já creio, sim,
+[G]Jesus morreu por [D]mim;
+[G]Pelo sangue Seu, que Ele verte[C]u,
+[G]Libertado fui por [D]fim.
+
+{comment: Estrofe 3}
+[G]Com lágrimas, pedi per[C]dão,
+[G]E dor, também sen[D]ti;
+[G]Veio, então, Jesus, e a mim fa[C]lou:
+"Foi por ti que Eu mor[D]ri".
+
+{comment: Coro}
+[G]Eu creio, sim, [C]Já creio, sim,
+[G]Jesus morreu por [D]mim;
+[G]Pelo sangue Seu, que Ele verte[C]u,
+[G]Libertado fui por [D]fim.
+
+{comment: Estrofe 4}
+[G]Eu sei que Deus, no Filho [C]Seu,
+[G]Me vê perfeito e [D]são;
+[G]Não há mais temor, só bendito a[C]mor,
+[G]Gozo no meu cora[D]ção.
+
+{comment: Coro}
+[G]Eu creio, sim, [C]Já creio, sim,
+[G]Jesus morreu por [D]mim;
+[G]Pelo sangue Seu, que Ele verte[C]u,
+[G]Libertado fui por [D]fim.`,
+  },
+  {
+    slug: "o-salvador-me-achou",
+    title: "O Salvador me Achou",
+    artist: "Frida Vingren · Harpa Cristã 397",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "salvação", "evangelização", "apelo", "domínio público"],
+    key: "G",
+    bpm: 92,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Texto em português: Frida Vingren (1891–1940), que atuou no Brasil; Harpa Cristã nº 397. Frida Vingren faleceu em 1940; o texto está em domínio público.",
+    notes:
+      "Hino de apelo evangelístico. Bom para cultos de evangelização e decisão.",
+    chordpro: `{comment: Estrofe 1}
+[G]Em pecados e temor o Salvador me a[C]chou,
+[G]Tão indigno pecador, sem ter do céu a [D]luz,
+[G]No Calvário ao morrer minh'alma resga[C]tou;
+[G]Meu perdão foi consu[D]mado lá na [G]cruz.
+
+{comment: Coro}
+[G]Vem ao Senhor, vem peca[C]dor:
+[G]Ele é terno e mui fiel, vem peca[D]dor!
+[G]Vem ao Senhor, Deus é a[C]mor;
+[G]Ouve Sua terna voz [D]"Vem, peca[G]dor"!
+
+{comment: Estrofe 2}
+[G]Do sepulcro ressurgiu meu Redentor Je[C]sus;
+[G]Ele a morte já venceu - também o nosso al[D]goz;
+[G]Vida eterna o pecador goza por Sua [C]cruz
+[G]Pois os mortos hão de ouvir [D]Sua terna [G]voz.
+
+{comment: Coro}
+[G]Vem ao Senhor, vem peca[C]dor:
+[G]Ele é terno e mui fiel, vem peca[D]dor!
+[G]Vem ao Senhor, Deus é a[C]mor;
+[G]Ouve Sua terna voz [D]"Vem, peca[G]dor"!
+
+{comment: Estrofe 3}
+[G]Para o céu subiu Jesus, ganha a vitória [C]cá.
+[G]E na dextra do bom Deus, tem-No por Media[D]dor,
+[G]Intercede em teu favor, não te detenhas [C]lá.
+[G]Não desprezes esta voz [D]de teu Se[G]nhor.
+
+{comment: Coro}
+[G]Vem ao Senhor, vem peca[C]dor:
+[G]Ele é terno e mui fiel, vem peca[D]dor!
+[G]Vem ao Senhor, Deus é a[C]mor;
+[G]Ouve Sua terna voz [D]"Vem, peca[G]dor"!`,
+  },
+  {
+    slug: "mais-perto-meu-deus-de-ti",
+    title: "Mais Perto, Meu Deus, de Ti",
+    artist: "Sarah F. Adams · versão João Gomes da Rocha · Harpa Cristã 187",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "salmos e hinos", "hinódia brasileira", "consagração", "oração", "domínio público"],
+    key: "G",
+    bpm: 76,
+    meter: "3/4",
+    language: "pt",
+    source:
+      "Hino tradicional em domínio público. Texto original: Sarah F. Adams (1841); versão brasileira: João Gomes da Rocha (1861–1947), em Salmos e Hinos e na Harpa Cristã nº 187.",
+    notes:
+      "Versão brasileira de um dos hinos mais conhecidos da hinódia cristã. Bom para oração, comunhão e encerramento.",
+    chordpro: `{comment: Estrofe 1}
+[G]Mais perto quero es[C]tar
+[G]Meu Deus, de [D]Ti!
+[G]Inda que seja a [C]dor
+[G]Que me una a [D]Ti,
+[G]Sempre hei de supli[C]car
+[G]Mais perto quero es[D]tar
+[G]Mais perto quero es[C]tar
+[G]Meu [D]Deus, de [G]Ti!
+
+{comment: Estrofe 2}
+[G]Andando triste, a[C]qui
+[G]Na soli[D]dão,
+[G]Paz e descanso a [C]mim
+[G]Teus braços [D]dão;
+[G]Nas trevas vou so[C]nhar,
+[G]Mais perto quero es[D]tar,
+[G]Mais perto quero es[C]tar,
+[G]Meu [D]Deus, de [G]Ti!
+
+{comment: Estrofe 3}
+[G]Minh'alma canta[C]rá
+[G]A Ti, Se[D]nhor!
+[G]E em Betel alça[C]rá
+[G]Padrão de a[D]mor,
+[G]Eu sempre hei de ro[C]gar
+[G]Mais perto quero es[D]tar,
+[G]Mais perto quero es[C]tar,
+[G]Meu [D]Deus, de [G]Ti!
+
+{comment: Estrofe 4}
+[G]E, quando Cristo, en[C]fim,
+[G]Me vier cha[D]mar,
+[G]Nos céus com serafi[C]ns,
+[G]Irei mo[D]rar.
+[G]Então me alegra[C]rei
+[G]Perto de Ti, meu [D]Rei.
+[G]Perto de Ti, meu [C]Rei,
+[G]Meu [D]Deus, de [G]Ti!`,
+  },
+  {
+    slug: "por-nossa-patria-oramos",
+    title: "Por Nossa Pátria Oramos",
+    artist: "João Gomes da Rocha · Harpa Cristã 636",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "pátria", "oração", "intercessão", "domínio público"],
+    key: "C",
+    bpm: 84,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Letra: João Gomes da Rocha (1861–1947); Harpa Cristã nº 636.",
+    notes:
+      "Oração pela pátria, pela igreja e pela paz social. Bom para cultos cívicos e intercessão pelo Brasil.",
+    chordpro: `{comment: Estrofe 1}
+[C]Por nossa Pátria ora[F]mos
+[C]A ti, supremo [G]Deus!
+[C]Por nosso lar clama[F]mos
+[C]A ti, ó Rei dos [G]céus!
+[F]Bendize a vida pasto[C]ril,
+[G]Governa o brio senho[C]ril,
+[F]Modera a lida mercan[C]til!
+[G]Deus salve a Pá[C]tria!
+
+{comment: Estrofe 2}
+[C]Da Pátria que nos des[F]te,
+[C]Desvie tua [G]mão
+[C]De desgraças, fome e [F]peste,
+[C]Perfídia e sedi[G]ção!
+[F]Sustenta a ordem nacio[C]nal,
+[G]O bom governo impar[C]cial,
+[F]E dá-nos graça divi[C]nal!
+[G]Deus salve a Pá[C]tria!
+
+{comment: Estrofe 3}
+[C]Dá-nos real civis[F]mo,
+[C]Fiel, constante, au[G]daz!
+[C]Promove o cristianis[F]mo
+[C]Do Príncipe da [G]paz!
+[F]Da Pátria afasta crenças [C]vãs,
+[G]Derrama bênçãos tempo[C]rãs!
+[F]Dominem só doutrinas [C]sãs!
+[G]Deus salve a Pá[C]tria!
+
+{comment: Estrofe 4}
+[C]A tua Igreja infla[F]ma
+[C]Com zelo e terno a[G]mor,
+[C]E seja o seu progra[F]ma
+[C]Cumprido com vi[G]gor!
+[F]Então, os salvos de Je[C]sus,
+[G]Lutando firmes pela [C]Cruz,
+[F]Difundirão de Cristo a [C]luz
+[G]Por toda a Pá[C]tria! Amém.`,
+  },
+  {
+    slug: "oracao-pela-patria",
+    title: "Oração pela Pátria",
+    artist: "William Edwin Entzminger · Harpa Cristã 634",
+    category: "protestante",
+    tags: ["brasil", "harpa cristã", "hinódia brasileira", "pátria", "oração", "intercessão", "domínio público"],
+    key: "G",
+    bpm: 100,
+    meter: "4/4",
+    language: "pt",
+    source:
+      "Hino da hinódia brasileira em domínio público. Letra: William Edwin Entzminger (1859–1930), escrita no Brasil; Harpa Cristã nº 634. Autor falecido em 1930.",
+    notes:
+      "Oração pela nação e pela evangelização do Brasil, com citação do Hino Nacional. Bom para cultos cívicos, Dia da Independência e intercessão pelo país.",
+    chordpro: `{comment: Estrofe 1}
+[G]Minha Pátria para [C]Cristo!
+[G]Eis a minha peti[D]ção.
+[G]Minha Pátria tão que[C]rida,
+[G]Eu te dei meu cora[D]ção.
+[C]Lar prezado, lar for[G]moso,
+[C]É por ti o meu a[D]mor.
+[G]Que o meu Deus de excelsa [C]graça
+[G]Te dispense seu fa[D]vor!
+
+{comment: Coro}
+[G]Salve Deus a minha [C]Pátria,
+[G]Minha Pátria varo[D]nil!
+[G]Salve Deus a minha [C]terra,
+[G]Esta terra do Bra[D]sil!
+
+{comment: Estrofe 2}
+[G]Quero, pois, com alegri[C]a,
+[G]Ver feliz a mãe gen[D]til,
+[G]Por vencer o Evange[C]lho
+[G]Nesta terra do Bra[D]sil.
+[C]Brava gente brasilei[G]ra,
+[C]Longe vá temor ser[D]vil;
+[G]Ou ficar a Pátria [C]salva,
+[G]Ou morrer pelo Bra[D]sil!
+
+{comment: Coro}
+[G]Salve Deus a minha [C]Pátria,
+[G]Minha Pátria varo[D]nil!
+[G]Salve Deus a minha [C]terra,
+[G]Esta terra do Bra[D]sil!`,
+  },
 ];
 
 const raw = fs.readFileSync(songsFile, "utf8");

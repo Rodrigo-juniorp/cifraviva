@@ -34,13 +34,13 @@ npm start
 
 ## Catálogo
 
-O catálogo inicial tem 32 músicas: dois textos litúrgicos latinos (`Pange Lingua` e `Ave Maria`) e 30 hinos protestantes históricos em domínio público — 16 em português, transcritos do **Cantor Cristão** (1891) a partir do Wikisource, e 14 textos originais em inglês de hinários tradicionais. As harmonizações e cifras foram editoradas para o CifraViva; letra, tradução e autoria aparecem no campo `source` de cada música.
+O catálogo inicial tem 41 músicas: dois textos litúrgicos latinos (`Pange Lingua` e `Ave Maria`) e 39 hinos protestantes históricos em domínio público — 25 em português e 14 em inglês. Dezesseis vêm do **Cantor Cristão** (1891), transcritos do Wikisource. Nove formam a coleção **Brasil**: textos em português de **Frida Vingren** na Harpa Cristã (falecida em 1940), versões e um hino original de **João Gomes da Rocha** no Salmos e Hinos (falecido em 1947) e uma oração pela pátria de **William Edwin Entzminger** (falecido em 1930). Os outros 14 são textos originais em inglês de hinários tradicionais. As harmonizações e cifras foram editoradas para o CifraViva; letra, tradução e autoria aparecem no campo `source` de cada música.
 
-Não é possível reunir “todas as músicas protestantes”: existem milhões de composições e boa parte do repertório moderno é protegida por direito autoral. Em vez de inventar letras ou publicar conteúdo sem licença, o projeto começa por uma seleção verificável de domínio público e cresce por contribuição, sempre com a fonte declarada. Hinos como “Sou Feliz com Jesus”, “Coroai”, “Noite de Paz”, “Ressurgiu” e “Ebenézer” estão no catálogo com texto histórico; composições contemporâneas entram apenas com autorização.
+Não é possível reunir “todas as músicas protestantes”: existem milhões de composições e boa parte do repertório moderno é protegida por direito autoral. Em vez de inventar letras ou publicar conteúdo sem licença, o projeto começa por uma seleção verificável de domínio público e cresce por contribuição, sempre com a fonte declarada. Hinos como “Sou Feliz com Jesus”, “Coroai”, “Noite de Paz”, “Ressurgiu” e “Ebenézer” estão no catálogo com texto histórico. A coleção Brasil traz autores que escreveram ou verteram hinos no país e já estão em domínio público; louvores brasileiros contemporâneos entram apenas com autorização expressa de autores ou editoras.
 
 ## IA opcional
 
-Sem chave, tudo funciona: o **planejador local** interpreta momento, tema, clima, quantidade e duração e monta o medley de forma determinística. O selo no chat mostra `modo local`.
+Sem chave, tudo funciona: o **planejador local** interpreta momento, tema, clima, quantidade e duração e monta o medley de forma determinística. Pedidos que citam Brasil, hinódia brasileira, Harpa Cristã, Frida Vingren, João Gomes da Rocha ou Cantor Cristão são restritos à coleção Brasil. O selo no chat mostra `modo local`.
 
 Para ativar a IA generativa, crie `.env.local` a partir de `.env.example`:
 

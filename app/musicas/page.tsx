@@ -43,7 +43,8 @@ export default async function SongsPage({
         <h1 className="mt-2 font-display text-4xl md:text-5xl">Todas as cifras</h1>
         <p className="mt-3 text-base leading-relaxed text-ink-soft">
           Católico, protestante ou comum às duas tradições. Filtre por tema, momento da
-          celebração ou busque pelo nome da música.
+          celebração ou busque pelo nome da música. A coleção <strong>Brasil</strong> reúne hinos
+          de Frida Vingren e versões de João Gomes da Rocha; use a tag Brasil para vê-los.
         </p>
       </header>
 

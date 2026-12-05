@@ -65,11 +65,15 @@ export default function AboutPage() {
                 transpor, sugerir capotraste e gerar a versão só letra sem perder a formatação.
               </p>
               <p>
-                O catálogo inicial é uma seleção de 30 hinos protestantes históricos em domínio
-                público — 16 em português, do <em>Cantor Cristão</em>, e 14 em inglês — além de dois
-                textos litúrgicos latinos. Não é “todas as músicas protestantes”: existem milhões
-                de composições, e uma parte do repertório moderno é protegida. O critério é incluir
-                apenas o que pode ser verificado e creditado, ampliando o catálogo por contribuição.
+                O catálogo inicial é uma seleção de 39 hinos protestantes históricos em domínio
+                público — 25 em português e 14 em inglês — além de dois textos litúrgicos latinos.
+                Dezesseis vêm do <em>Cantor Cristão</em>. Os outros nove formam a coleção{" "}
+                <strong>Brasil</strong>, com textos em português de Frida Vingren na{" "}
+                <em>Harpa Cristã</em>, versões e um hino original de João Gomes da Rocha no{" "}
+                <em>Salmos e Hinos</em> e uma oração pela pátria de W. E. Entzminger. Não é “todas
+                as músicas protestantes”: existem milhões de composições, e uma parte do repertório
+                moderno é protegida. O critério é incluir apenas o que pode ser verificado e
+                creditado, ampliando o catálogo por contribuição.
               </p>
             </div>
           </section>

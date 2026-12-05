@@ -96,7 +96,19 @@ const MOODS: Mood[] = [
     tags: ["consagração", "entrega", "resposta"],
     tempo: "slow",
   },
+  {
+    id: "confianca",
+    label: "Confiança",
+    pattern: /confian|consolo|consolac|descans|esperanc|provac|tribulac|fiel/,
+    tags: ["confiança", "consolação", "fé", "esperança", "descanso"],
+    tempo: "mid",
+  },
 ];
+
+// Pedidos que apontam para a hinódia brasileira (Frida Vingren, João Gomes da Rocha,
+// Harpa Cristã, Cantor Cristão). O texto já chega normalizado, sem acentos.
+const BRAZIL_PATTERN =
+  /brasil|brasileir|nacional|harpa crist|hinodia brasileira|frida vingren|joao gomes da rocha|cantor cristao/;
 
 const DEFAULT_MOOD: Mood = {
   id: "adoracao",
@@ -154,7 +166,12 @@ function detectCategory(text: string): "catolico" | "protestante" | null {
   return null;
 }
 
-function scoreSong(song: Song, moods: Mood[], tempo: "slow" | "mid" | "fast"): number {
+function scoreSong(
+  song: Song,
+  moods: Mood[],
+  tempo: "slow" | "mid" | "fast",
+  brazil = false,
+): number {
   const tagSet = new Set(song.tags.map(normalize));
   const haystack = normalize(`${song.title} ${song.artist} ${song.tags.join(" ")}`);
   let score = 0;
@@ -165,6 +182,8 @@ function scoreSong(song: Song, moods: Mood[], tempo: "slow" | "mid" | "fast"): n
     }
     if (mood.pattern.test(haystack)) score += 2;
   }
+
+  if (brazil && tagSet.has("brasil")) score += 8;
 
   if (tempo === "fast") score += song.bpm / 30;
   else if (tempo === "slow") score += (140 - song.bpm) / 25;
@@ -224,11 +243,20 @@ export function buildLocalMedley(message: string, history: string[], songs: Song
   const moods = detectMoods(text);
   const primary = moods[0] ?? DEFAULT_MOOD;
   const category = detectCategory(text);
+  const brazil = BRAZIL_PATTERN.test(text);
 
   let pool = songs;
+  let brazilPool = false;
   if (category) {
     const filtered = songs.filter((song) => song.category === category || song.category === "comum");
     if (filtered.length >= 2) pool = filtered;
+  }
+  if (brazil) {
+    const national = songs.filter((song) => song.tags.some((tag) => normalize(tag) === "brasil"));
+    if (national.length >= 2) {
+      pool = national;
+      brazilPool = true;
+    }
   }
   if (pool.length === 0) pool = songs;
 
@@ -251,7 +279,10 @@ export function buildLocalMedley(message: string, history: string[], songs: Song
 
   const scored = pool
     .filter((song) => !explicit.some((item) => item.slug === song.slug))
-    .map((song) => ({ song, score: scoreSong(song, moods.length ? moods : [primary], primary.tempo) }))
+    .map((song) => ({
+      song,
+      score: scoreSong(song, moods.length ? moods : [primary], primary.tempo, brazil),
+    }))
     .sort((a, b) => b.score - a.score || a.song.title.localeCompare(b.song.title))
     .map((item) => item.song);
 
@@ -312,9 +343,10 @@ export function buildLocalMedley(message: string, history: string[], songs: Song
     Palavra: "Medley da Palavra",
   };
   const primaryLabel = uniqueLabels[0] ?? "Adoração";
-  const title = titlePrefix[primaryLabel]
+  const baseTitle = titlePrefix[primaryLabel]
     ? `${titlePrefix[primaryLabel]}${uniqueLabels[1] ? ` e ${uniqueLabels[1]}` : ""}`
     : `Medley de ${themeLabel}`;
+  const title = brazil ? `Medley Brasil — ${themeLabel}` : baseTitle;
 
   const total = sections.reduce((sum, section) => sum + section.seconds, 0);
 
@@ -336,8 +368,18 @@ export function buildLocalMedley(message: string, history: string[], songs: Song
       total,
     )}, começando em ${sections[0].key} e fechando em ${
       sections[sections.length - 1].key
-    }. Planejado pelo modo local do CifraViva.`,
-    themeTags: moods.length ? moods.map((mood) => mood.label) : ["Adoração"],
+    }. ${
+      brazilPool
+        ? "Seleção restrita à coleção Brasil (Frida Vingren e João Gomes da Rocha). "
+        : brazil
+          ? "Não há hinos brasileiros suficientes no catálogo; a seleção usa o repertório geral. "
+          : ""
+    }Planejado pelo modo local do CifraViva.`,
+    themeTags: brazilPool
+      ? [...(moods.length ? moods.map((mood) => mood.label) : ["Adoração"]), "Brasil"]
+      : moods.length
+        ? moods.map((mood) => mood.label)
+        : ["Adoração"],
     sections,
     script,
     totalSeconds: total,
@@ -371,7 +413,7 @@ Monta medleys (sequências de canções emendadas) para missas, cultos e momento
 
 Regras:
 1. Use EXCLUSIVAMENTE músicas do catálogo fornecido, identificadas pelo campo "slug".
-2. Respeite o pedido do usuário: tema, quantidade de canções, andamento, tradição (católica/protestante) e duração.
+2. Respeite o pedido do usuário: tema, quantidade de canções, andamento, tradição (católica/protestante) e duração. Se o pedido mencionar Brasil, hinódia brasileira, Harpa Cristã, Frida Vingren, João Gomes da Rocha ou Cantor Cristão, priorize as músicas com a tag "brasil".
 3. Construa um arco musical coerente (abertura, desenvolvimento, clímax, encerramento).
 4. Escolha o tom de cada seção pensando em transições suaves. Use os tons originais quando fizer sentido.
 5. As transições devem ser curtas e práticas para quem está no palco.
